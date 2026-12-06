@@ -1,23 +1,25 @@
 {
- "version": "1.38",
- "code": 48,
+ "version": "1.39",
+ "code": 49,
  "minSdk": 33,
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "notes": [
-  "Say it, it's saved: \"add buy milk to my notes\" makes a note at once, and a message confirms it with an Open button.",
-  "Keep a good answer: \"save this to my notes\" keeps the last answer in the chat as a note.",
-  "Updates first: Sqynet updates now sits at the top of System, so a new version is the first thing you see."
+  "A word or two is enough: save a place once, then ask \"mpv Taipan to HKL\" without the full address.",
+  "Paste a whole address: Sqynet keeps the name and remembers the rest as the address.",
+  "Which one? If two of your places share a word, Sqynet asks and gives a button for each.",
+  "Safer: other apps and booby-trapped backups or feeds can no longer upset Sqynet.",
+  "Fresh rates: the built-in exchange rates are from 6 Dec 2026."
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.38/Sqynet-1.38-2026-12-06.apk",
-   "size": 19508103,
-   "sha256": "8ac49d849feb7c0f778f65ce9b969891756046f3db20bfb5d3e6cb9f47091feb"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.39/Sqynet-1.39-2026-12-07.apk",
+   "size": 19518191,
+   "sha256": "45cf61067e597e40c2b8bf077743992d2e201dc49f2889aa1c70cac585f596a8"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.38/Sqynet-with-notifications-1.38-2026-12-06.apk",
-   "size": 19510489,
-   "sha256": "02e585896b642fef8fef1f606497852f73536735442363c881af37c70b9774ee"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.39/Sqynet-with-notifications-1.39-2026-12-07.apk",
+   "size": 19520578,
+   "sha256": "991e3453355c14e67db27a6ee229a0e65b4b8bf0d3a1fe804a570b8bc226f44a"
   }
  }
 }
