@@ -1,0 +1,23 @@
+{
+ "version": "1.38",
+ "code": 48,
+ "minSdk": 33,
+ "date": "2026-12-06",
+ "notes": [
+  "Say it, it's saved: \"add buy milk to my notes\" makes a note at once, and a message confirms it with an Open button.",
+  "Keep a good answer: \"save this to my notes\" keeps the last answer in the chat as a note.",
+  "Updates first: Sqynet updates now sits at the top of System, so a new version is the first thing you see."
+ ],
+ "apk": {
+  "plain": {
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.38/Sqynet-1.38-2026-12-06.apk",
+   "size": 19508103,
+   "sha256": "8ac49d849feb7c0f778f65ce9b969891756046f3db20bfb5d3e6cb9f47091feb"
+  },
+  "notifs": {
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.38/Sqynet-with-notifications-1.38-2026-12-06.apk",
+   "size": 19510489,
+   "sha256": "02e585896b642fef8fef1f606497852f73536735442363c881af37c70b9774ee"
+  }
+ }
+}
