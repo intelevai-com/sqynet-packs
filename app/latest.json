@@ -1,25 +1,25 @@
 {
- "version": "1.41",
- "code": 51,
+ "version": "1.42",
+ "code": 52,
  "minSdk": 33,
  "date": "2026-12-07",
  "notes": [
-  "The price comes first: \"sky sierra to klcc\" shows the MPV and Sedan prices at the top, even for a trip you logged.",
-  "Names written together or apart: \"sky sierra\" finds \"The Valley SkySierra\", and \"skysierra\" finds \"Sky Sierra\".",
-  "Ask it any way: \"berapa mpv dari klcc ke sky sierra\", \"klcc - sky sierra\", \"how far is klcc from sky sierra\", \"klcc to sky sierra by mpv\", \"... pls\", \"... 8am\" or \"... 6 pax\".",
-  "Block letters kept: \"mpv kuang a to hkl\" is Kuang A, not Kuang D, and \"1 Utama\" works as a place.",
-  "One tap to the price: if Sqynet asks \"Where is ...?\", the button with your saved place asks the price again."
+  "A bigger Places pack: about 333,000 places instead of 64,000, with condos, shops, places to eat, offices, parks, temples and churches, bus stops and roads.",
+  "Fares to almost anywhere: \"mpv klcc to sky sierra\" or \"mpv batu caves to klia\" works with no pin, straight from the map.",
+  "The place you mean: a mall beats the bus stop named after it, and a road or shop with a common name is picked near your area first.",
+  "One-tap update: System > Packs shows \"Update\" on the Places pack. The old pack keeps answering until the new one is ready.",
+  "Fresh rates: the built-in exchange rates are from 7 Dec 2026."
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.41/Sqynet-1.41-2026-12-07.apk",
-   "size": 19524363,
-   "sha256": "6cca38f4fc2121d18c7b67b7eb8c6983d0aa501a7140753c35f820281f04d1fa"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.42/Sqynet-1.42-2026-12-07.apk",
+   "size": 19536899,
+   "sha256": "dbb2e1b5f2aa16cb86ef200fc0a04717e3882ef0ad5300f5beff782332605ca0"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.41/Sqynet-with-notifications-1.41-2026-12-07.apk",
-   "size": 19526747,
-   "sha256": "4066692df1571e90d557b5f8509a7e54b2ee0c16aedbb0a81bc33195fad94e8f"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.42/Sqynet-with-notifications-1.42-2026-12-07.apk",
+   "size": 19539286,
+   "sha256": "5369b8e4e8071e443b79d8d603f5a3980a01b52f75f1d5607d44ab83785afc90"
   }
  }
 }
