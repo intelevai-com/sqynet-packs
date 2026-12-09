@@ -1,25 +1,26 @@
 {
- "version": "1.42",
- "code": 52,
+ "version": "1.43",
+ "code": 53,
  "minSdk": 33,
- "date": "2026-12-07",
+ "date": "2026-12-09",
  "notes": [
-  "A bigger Places pack: about 333,000 places instead of 64,000, with condos, shops, places to eat, offices, parks, temples and churches, bus stops and roads.",
-  "Fares to almost anywhere: \"mpv klcc to sky sierra\" or \"mpv batu caves to klia\" works with no pin, straight from the map.",
-  "The place you mean: a mall beats the bus stop named after it, and a road or shop with a common name is picked near your area first.",
-  "One-tap update: System > Packs shows \"Update\" on the Places pack. The old pack keeps answering until the new one is ready.",
-  "Fresh rates: the built-in exchange rates are from 7 Dec 2026."
+  "A pen bar on every note: pick Pen and write over, between or under the text. The paper goes on under the text.",
+  "Clean lines from any pen: Smooth turns shaky lines from cheap pens into clean ones.",
+  "S Pen aware: once an S Pen touches the page, fingers scroll and only the pen writes, and a resting palm leaves no marks.",
+  "Highlighter, eraser, 8 colours, Undo and Redo: your handwriting moves with its paragraph when you edit the text.",
+  "Drawing pictures: in Write, open Format and tap Drawing; the picture goes into the note, tap it to change it.",
+  "Fresh rates: the built-in exchange rates are from 9 Dec 2026."
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.42/Sqynet-1.42-2026-12-07.apk",
-   "size": 19536899,
-   "sha256": "dbb2e1b5f2aa16cb86ef200fc0a04717e3882ef0ad5300f5beff782332605ca0"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.43/Sqynet-1.43-2026-12-09.apk",
+   "size": 19562258,
+   "sha256": "04d4cd84ee348e67411e7ea284c6d938b0ec52f79d4e7bd5f83687e22f73a062"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.42/Sqynet-with-notifications-1.42-2026-12-07.apk",
-   "size": 19539286,
-   "sha256": "5369b8e4e8071e443b79d8d603f5a3980a01b52f75f1d5607d44ab83785afc90"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.43/Sqynet-with-notifications-1.43-2026-12-09.apk",
+   "size": 19564645,
+   "sha256": "5f59d7f4f300acc3ea47dcf0dc841de3ffae249a59b6a4a60939fa43de3c936e"
   }
  }
 }
