@@ -1,26 +1,24 @@
 {
- "version": "1.43",
- "code": 53,
+ "version": "1.44",
+ "code": 54,
  "minSdk": 33,
  "date": "2026-12-09",
  "notes": [
-  "A pen bar on every note: pick Pen and write over, between or under the text. The paper goes on under the text.",
-  "Clean lines from any pen: Smooth turns shaky lines from cheap pens into clean ones.",
-  "S Pen aware: once an S Pen touches the page, fingers scroll and only the pen writes, and a resting palm leaves no marks.",
-  "Highlighter, eraser, 8 colours, Undo and Redo: your handwriting moves with its paragraph when you edit the text.",
-  "Drawing pictures: in Write, open Format and tap Drawing; the picture goes into the note, tap it to change it.",
-  "Fresh rates: the built-in exchange rates are from 9 Dec 2026."
+  "Notes open in Hand: your first swipe scrolls the note. Tap Pen when you want to write.",
+  "Two fingers always scroll, even while you are using the pen with a finger.",
+  "The pen and eraser keep working after a scroll, and a fingertip pressed flat still writes.",
+  "Fresh rates: the built-in exchange rates are from 9 Dec 2026 (later in the day)."
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.43/Sqynet-1.43-2026-12-09.apk",
-   "size": 19562258,
-   "sha256": "04d4cd84ee348e67411e7ea284c6d938b0ec52f79d4e7bd5f83687e22f73a062"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.44/Sqynet-1.44-2026-12-09.apk",
+   "size": 19562818,
+   "sha256": "9ef290abf5644ff722b0202573c0b9cbd61c10d2c7e682b49588817ef1c96813"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.43/Sqynet-with-notifications-1.43-2026-12-09.apk",
-   "size": 19564645,
-   "sha256": "5f59d7f4f300acc3ea47dcf0dc841de3ffae249a59b6a4a60939fa43de3c936e"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.44/Sqynet-with-notifications-1.44-2026-12-09.apk",
+   "size": 19565203,
+   "sha256": "6c72deea34da672d70e17bd1c1314f594bfe7cf98f3794e94aa2e41e40d26509"
   }
  }
 }
