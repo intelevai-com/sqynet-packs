@@ -1,24 +1,25 @@
 {
- "version": "1.44",
- "code": 54,
+ "version": "1.45",
+ "code": 55,
  "minSdk": 33,
  "date": "2026-12-09",
  "notes": [
-  "Notes open in Hand: your first swipe scrolls the note. Tap Pen when you want to write.",
-  "Two fingers always scroll, even while you are using the pen with a finger.",
-  "The pen and eraser keep working after a scroll, and a fingertip pressed flat still writes.",
-  "Fresh rates: the built-in exchange rates are from 9 Dec 2026 (later in the day)."
+  "Icons, like Samsung Notes: the pen bar is all clean icons now.",
+  "Undo and Redo always in sight: they stay at the right end of the bar.",
+  "Three colours, any colour: hold a colour to change it, from a colour square or by typing its hex number. The highlighter keeps its own three.",
+  "Line correction, 0 to 10: tap the curve icon and slide. 0 keeps your line exactly as drawn; higher turns shaky curves into smooth ones and keeps sharp corners sharp. A sample line shows the result as ",
+  "Fresh rates: the built-in exchange rates are from 9 Dec 2026 (evening)."
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.44/Sqynet-1.44-2026-12-09.apk",
-   "size": 19562818,
-   "sha256": "9ef290abf5644ff722b0202573c0b9cbd61c10d2c7e682b49588817ef1c96813"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.45/Sqynet-1.45-2026-12-09.apk",
+   "size": 19570302,
+   "sha256": "f1f9181a6d61dcee0a42b2656515e29eac9b89cc1cd5d4aedb210fcd4757d74e"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.44/Sqynet-with-notifications-1.44-2026-12-09.apk",
-   "size": 19565203,
-   "sha256": "6c72deea34da672d70e17bd1c1314f594bfe7cf98f3794e94aa2e41e40d26509"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.45/Sqynet-with-notifications-1.45-2026-12-09.apk",
+   "size": 19572688,
+   "sha256": "8f48e694c709e9d980a38228853a7e0bf986231226cba1bbc7cc5e7f9f3b8c66"
   }
  }
 }
