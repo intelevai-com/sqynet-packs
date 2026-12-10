@@ -1,25 +1,24 @@
 {
- "version": "1.46",
- "code": 56,
+ "version": "1.47",
+ "code": 57,
  "minSdk": 33,
  "date": "2026-12-10",
  "notes": [
-  "Tune my pen: in the Line correction box, trace a few lines, the alphabet, numbers and a sentence. Sqynet learns where your pen lands, how much it shakes, the little tail as it lifts and where it skips",
-  "Each pen its own way: the S Pen, a cheap pen and your finger each keep their own tuning and their own Line correction level.",
-  "Ink reaches the edges: you can write right up to the sides and bottom of the note box.",
-  "Back closes it: Android Back now closes the tracing page, the colour picker and the Line correction box.",
-  "Fresh rates: the built-in exchange rates are from 10 Dec 2026."
+  "Cheap pens write on more phones: a pen whose tip the screen sees as a long thin shape is no longer mistaken for a resting palm.",
+  "Small handwriting keeps its shape: Line correction now fits the size of your writing, so even the strongest level never flattens a small letter.",
+  "Neater letter starts: where a screen holds the pen still for a moment after it lands, the start of the line is drawn as a curve instead of a straight stick.",
+  "Fresh rates: the built-in exchange rates are from 10 Dec 2026 (afternoon)."
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.46/Sqynet-1.46-2026-12-10.apk",
-   "size": 19588840,
-   "sha256": "46d2b5d70336ab907cdd93ea04d8b28cb615db8ed4fbb661ca3fe0c4cbdc17d1"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.47/Sqynet-1.47-2026-12-10.apk",
+   "size": 19590528,
+   "sha256": "7b8eac47e386add332a99a6cdc2320529e2f235b5c25e615c0dd0142b95b3188"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.46/Sqynet-with-notifications-1.46-2026-12-10.apk",
-   "size": 19591227,
-   "sha256": "9d13a544890ef08b0775023df549393d17ac0009767fed412e46791c4e8d8be9"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.47/Sqynet-with-notifications-1.47-2026-12-10.apk",
+   "size": 19592915,
+   "sha256": "d9502131946ae007447f045bd5239eeae5979183d1730176a40a105c40501e2a"
   }
  }
 }
