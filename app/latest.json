@@ -1,24 +1,32 @@
 {
- "version": "1.47",
- "code": 57,
+ "version": "1.57",
+ "code": 67,
  "minSdk": 33,
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "notes": [
-  "Cheap pens write on more phones: a pen whose tip the screen sees as a long thin shape is no longer mistaken for a resting palm.",
-  "Small handwriting keeps its shape: Line correction now fits the size of your writing, so even the strongest level never flattens a small letter.",
-  "Neater letter starts: where a screen holds the pen still for a moment after it lands, the start of the line is drawn as a curve instead of a straight stick.",
-  "Fresh rates: the built-in exchange rates are from 10 Dec 2026 (afternoon)."
+  "Write big, it lands small: tap the strip button next to Pen, write big along the bottom of the screen, and your writing lands at a neat size on the page.",
+  "It moves on by itself: the strip slides along as you write and starts a new line at the end of the page, never in the middle of a word.",
+  "Space, New line, Undo, size: buttons on the strip; tap the page to choose where the writing goes.",
+  "Steady page: the note no longer shakes while you write.",
+  "Full screen note: one button makes the note fill the screen; Sqynet's buttons stay.",
+  "Smooth strip: your writing glides along instead of jumping, and never moves under the pen.",
+  "Two fingers move it: slide two fingers left or right on the strip to see what you wrote before, or to make room. Up is Undo, down is Redo.",
+  "Write on the page too: with the strip open, the pen still draws on the page and two fingers scroll it.",
+  "Tips as you go: short hints show the two-finger gestures until you have used them.",
+  "Undo in the strip goes back: the first Undo stays put; the next brings cut-off writing back into view.",
+  "Your writing, made neat: pause for a second after a word and Sqynet rewrites it in clean handwriting, the same size and colour you wrote it.",
+  "It learns your own letters: in the Line correction box, tap Teach my letters and write each letter a few times. Sqynet reads your words by your own letter shapes, in English and Malay, all on the devi"
  ],
  "apk": {
   "plain": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.47/Sqynet-1.47-2026-12-10.apk",
-   "size": 19590528,
-   "sha256": "7b8eac47e386add332a99a6cdc2320529e2f235b5c25e615c0dd0142b95b3188"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.57/Sqynet-1.57-2026-12-11.apk",
+   "size": 19975684,
+   "sha256": "812bc020b64dbf61fe50cf345767a56e2c6a2df093ab0c200d2b3bcfc175e2fd"
   },
   "notifs": {
-   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.47/Sqynet-with-notifications-1.47-2026-12-10.apk",
-   "size": 19592915,
-   "sha256": "d9502131946ae007447f045bd5239eeae5979183d1730176a40a105c40501e2a"
+   "url": "https://github.com/intelevai-com/sqynet-packs/releases/download/app-1.57/Sqynet-with-notifications-1.57-2026-12-11.apk",
+   "size": 19978071,
+   "sha256": "54cb5ed835836d44244a73eb48adac40e8295d4cc5bc46e80fc32543ee1f5912"
   }
  }
 }
